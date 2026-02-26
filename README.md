@@ -50,6 +50,7 @@ CSS3
 
 Bootstrap
 
+```
 📁 Project Structure
 src/main/java
  └── com.xworkz.project
@@ -67,6 +68,8 @@ src/main/webapp
  │    └── views (JSP files)
  ├── css
  └── index.jsp
+
+```
 
 ⚙ Configuration Included
 
